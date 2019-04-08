@@ -26,7 +26,7 @@ Nästa gång ska jag färdigställa skissen och alla funktioner som den ska ha. 
 Idag har jag gjort ett Er-diagram för databasen och även startat ett dokument för att tydligare se vilka funktioner och länkar webbshoppen ska ha. Jag har fått upp en arkitektur för både frontend och backend mapparna
 
 #### Problem:
-Jag hade problem med att börja implementera funktionerna i backend, (index.slim). 
+Jag hade problem med att börja implementera funktionerna i backend (index.slim). Det kan vara mitt tankesätt som är problemet.
 
 #### Nästa gång:
-Lösa problemet och fortsätta med frontend
+Lösa problemet och fortsätta med backend funktionerna så långt jag kan. Börja implementera linken mellan back- och frontend.
