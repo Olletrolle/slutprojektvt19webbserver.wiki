@@ -30,3 +30,14 @@ Jag hade problem med att börja implementera funktionerna i backend (index.slim)
 
 #### Nästa gång:
 Lösa problemet och fortsätta med backend funktionerna så långt jag kan. Börja implementera linken mellan back- och frontend.
+
+08-04-2019
+#### Gjort idag:
+Jag löste implementeringsproblemet, då slim inte kommer behövas utan jag ska arbeta med .json. Jag bearbetade mitt er-diagram och har använt vue-router för att få en bättre struktur mellan vyerna, jag har också startat cssen i navigeringen och footern.
+
+#### Problem:
+Jag har lite problem 
+
+#### Nästa gång:
+
+****
