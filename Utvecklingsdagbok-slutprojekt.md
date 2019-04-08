@@ -36,7 +36,7 @@ Lösa problemet och fortsätta med backend funktionerna så långt jag kan. Bör
 Jag löste implementeringsproblemet, då slim inte kommer behövas utan jag ska arbeta med .json. Jag bearbetade mitt er-diagram och har använt vue-router för att få en bättre struktur mellan vyerna, jag har också startat cssen i navigeringen och footern.
 
 #### Problem:
-Jag har lite problem 
+Jag hade problem
 
 #### Nästa gång:
 
