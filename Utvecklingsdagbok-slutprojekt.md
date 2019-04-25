@@ -41,3 +41,13 @@ Jag hade problem
 #### Nästa gång:
 
 ****
+
+25-04-2019
+#### Gjort idag:
+Idag har jag fixat länken mellan backend och frontend genom att använda router funktionen i vue och en proxy config fil från internet som tillåter kommunikation genom json filer mellan backend och frontend. Jag gjorde även förbättringar i min layout och arbetade med scssen. Desutom gjorde jag ett försök med att loopa ut bilder från databasen till home sidan
+
+#### Problem:
+Jag hade ett stort problem med att dela upp min layout och produkt sidan där jag inte kom ihåg hur man länkar routes på korrekt vis. Jag fick hjälp att lägga min layout på korrekt plats och förstå bättre hur routes fungerar. Jag hade också problem med att lösa länken mellan frontend och backend.
+
+#### Nästa gång:
+Ska jag lösa hur man loopar bilder från databasen till frontend, så att man kan se produkterna
