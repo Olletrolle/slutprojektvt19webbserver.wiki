@@ -50,4 +50,16 @@ Idag har jag fixat länken mellan backend och frontend genom att använda router
 Jag hade ett stort problem med att dela upp min layout och produkt sidan där jag inte kom ihåg hur man länkar routes på korrekt vis. Jag fick hjälp att lägga min layout på korrekt plats och förstå bättre hur routes fungerar. Jag hade också problem med att lösa länken mellan frontend och backend.
 
 #### Nästa gång:
-Ska jag lösa hur man loopar bilder från databasen till frontend, så att man kan se produkterna
+Ska jag lösa hur man loopar bilder från databasen till frontend, så att man kan se produkterna och även påbörja loginsystemet.
+
+02-05-2019
+#### Gjort idag:
+Jag har arbetat med ett fungerande inloggningssystem som fungerar genom vue och json. Jag hade däremot inte tillräckligt med kunskap för att göra det på korrekt sätt och fick hjälp av David och mina klasskompisar.
+
+#### Problem:
+Jag hade som sagt problem med att jag inte hade tillräckligt med kunskap för att kommunicera mellan backend och frontend genom vue och json. Jag saknar därför några komponenter för att min inloggning i frontend ska kunna hemta data från databasen. Jag sitter fast med en error 500, vilket är en server errror.
+
+#### Nästa gång:
+Nästa gång ska jag försöka lösa inloggningen och även på att göra nya användare.
+
+****
