@@ -64,3 +64,14 @@ Jag hade som sagt problem med att jag inte hade tillräckligt med kunskap för a
 Nästa gång ska jag försöka lösa inloggningen och även på att göra nya användare. Vilket innebär att skicka den skrivna datan från vue filerna till backend och in i databasen.
 
 ****
+
+09-05-2019
+#### Gjort idag:
+Idag har jag dokumenterat min applikation med git, yard och yard-sinatra
+
+#### Problem:
+Jag hade problem med att installera de gems och bundels som krävdes för att få en fungerande gemfile. Jag löste det genom att problem söka min kod. Jag hade inte skapat gemfile på ett korrekt sätt och gick igenom alla stegen igen för att lösa det. 
+
+#### Nästa gång:
+Fortfarande lösa inloggningssystemet och att skapa nya användare. Be David att hjälpa mig förstå mer.
+****
