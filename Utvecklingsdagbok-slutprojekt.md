@@ -33,12 +33,13 @@ Lösa problemet och fortsätta med backend funktionerna så långt jag kan. Bör
 
 08-04-2019
 #### Gjort idag:
-Jag löste implementeringsproblemet, då slim inte kommer behövas utan jag ska arbeta med .json. Jag bearbetade mitt er-diagram och har använt vue-router för att få en bättre struktur mellan vyerna, jag har också startat cssen i navigeringen och footern.
+Jag löste implementeringsproblemet, då slim filerna inte kommer behövas, då jag ska arbeta med .json. Jag bearbetade mitt er-diagram och har använt vue-router för att få en bättre struktur mellan vyerna, jag har också startat cssen i navigeringen och footern.
 
 #### Problem:
-Jag hade problem
+Jag hade problem med implementeringen och hade inte förstått att slim filerna var överflödiga. Jag fick hjälp att förstå att de vue filerna som ligger i frontend är de filer som ersätter slim.
 
 #### Nästa gång:
+Jag ska arbeta med vue layouten då inte alla mina vyer fungerar på korrekt sätt.
 
 ****
 
@@ -60,6 +61,6 @@ Jag har arbetat med ett fungerande inloggningssystem som fungerar genom vue och 
 Jag hade som sagt problem med att jag inte hade tillräckligt med kunskap för att kommunicera mellan backend och frontend genom vue och json. Jag saknar därför några komponenter för att min inloggning i frontend ska kunna hemta data från databasen. Jag sitter fast med en error 500, vilket är en server errror.
 
 #### Nästa gång:
-Nästa gång ska jag försöka lösa inloggningen och även på att göra nya användare.
+Nästa gång ska jag försöka lösa inloggningen och även på att göra nya användare. Vilket innebär att skicka den skrivna datan från vue filerna till backend och in i databasen.
 
 ****
